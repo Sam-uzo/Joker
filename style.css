@@ -1,0 +1,52 @@
+body {
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background-image: url(https://res.cloudinary.com/dk10vcfuz/image/upload/v1765281441/camel_k1xtxc.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.mother_box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: #ffd166;
+  padding: 20px;
+  border-radius: 10px;
+}
+.joke_number {
+  display: flex;
+  justify-content: center;
+}
+.joke_box {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+.button_container {
+  display: flex;
+  justify-content: center;
+}
+.image {
+  width: 76px;
+  object-fit: cover;
+  border-radius: 38px;
+}
+.button {
+  border-radius: 38px;
+  border: none;
+  padding: 0px;
+}
+.button:hover {
+  cursor: pointer;
+  width: 82px;
+  background-color: #9b5de5;
+  .ppp {
+    display: none;
+  }
+}
+.ppp {
+  margin-top: 0px;
+}
